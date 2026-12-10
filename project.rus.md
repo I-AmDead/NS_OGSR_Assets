@@ -47,17 +47,17 @@ NS OGSR
 Дневники разработки
 </summary>
 
-**Дневник разработки 1**  
-<iframe src="https://www.youtube.com/embed/dhMjK9UagVY" width="100%" height="315" allowfullscreen></iframe>
+**Дневник разработки 1**
+![Дневник разработки 1](https://www.youtube.com/embed/dhMjK9UagVY)
 
-**Дневник разработки 2**  
-<iframe src="https://www.youtube.com/embed/-_glvCAbsKY" width="100%" height="315" allowfullscreen></iframe>
+**Дневник разработки2** 
+![Дневник разработки 2](https://www.youtube.com/embed/-_glvCAbsKY)
 
-**Дневник разработки 3**  
-<iframe src="https://www.youtube.com/embed/IJAiTlyW8zM" width="100%" height="315" allowfullscreen></iframe>
+**Дневник разработки 3**
+![Дневник разработки 3](https://www.youtube.com/embed/IJAiTlyW8zM)
 
-**Дневник разработки 4**  
-<iframe src="https://www.youtube.com/embed/V5jz3F1FI8E" width="100%" height="315" allowfullscreen></iframe>
+**Дневник разработки 4**
+![Дневник разработки 4](https://www.youtube.com/embed/V5jz3F1FI8E)
 
 </details>
 <details>

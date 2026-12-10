@@ -48,16 +48,16 @@ Development diaries
 </summary>
 
 **Development diary 1**
-![Видео](https://www.youtube.com/embed/dhMjK9UagVY)
+![Development diary 1](https://www.youtube.com/embed/dhMjK9UagVY)
 
 **Development diary 2** 
-![Видео](https://www.youtube.com/embed/-_glvCAbsKY)
+![Development diary 2](https://www.youtube.com/embed/-_glvCAbsKY)
 
 **Development diary 3**
-![Видео](https://www.youtube.com/embed/IJAiTlyW8zM)
+![Development diary 3](https://www.youtube.com/embed/IJAiTlyW8zM)
 
 **Development diary 4**
-![Видео](https://www.youtube.com/embed/V5jz3F1FI8E)
+![Development diary 4](https://www.youtube.com/embed/V5jz3F1FI8E)
 
 </details>
 <details>
