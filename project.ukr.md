@@ -47,17 +47,10 @@ NS OGSR
 Щоденники розробки
 </summary>
 
-**Щоденник розробки 1**
-![Щоденник розробки 1](https://www.youtube.com/embed/dhMjK9UagVY)
-
-**Щоденник розробки 2** 
-![Щоденник розробки 2](https://www.youtube.com/embed/-_glvCAbsKY)
-
-**Щоденник розробки 3**
-![Щоденник розробки 3](https://www.youtube.com/embed/IJAiTlyW8zM)
-
-**Щоденник розробки 4**
-![Щоденник розробки 4](https://www.youtube.com/embed/V5jz3F1FI8E)
+![Щоденник розробки 1](https://youtu.be/dhMjK9UagVY?si=gA9vPULxatAHl5mi)
+![Щоденник розробки 2](https://youtu.be/-_glvCAbsKY?si=ENWqw2508XPJhsSA)
+![Щоденник розробки 3](https://youtu.be/IJAiTlyW8zM?si=c5k2JBdYWdzinGna)
+![Щоденник розробки 4](https://youtu.be/V5jz3F1FI8E?si=LoJgnzGEkkOM0ea_)
 
 </details>
 <details>

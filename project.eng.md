@@ -47,17 +47,10 @@ NS OGSR
 Development diaries
 </summary>
 
-**Development diary 1**
-![Development diary 1](https://www.youtube.com/embed/dhMjK9UagVY)
-
-**Development diary 2** 
-![Development diary 2](https://www.youtube.com/embed/-_glvCAbsKY)
-
-**Development diary 3**
-![Development diary 3](https://www.youtube.com/embed/IJAiTlyW8zM)
-
-**Development diary 4**
-![Development diary 4](https://www.youtube.com/embed/V5jz3F1FI8E)
+![Development diary 1](https://youtu.be/dhMjK9UagVY?si=gA9vPULxatAHl5mi)
+![Development diary 2](https://youtu.be/-_glvCAbsKY?si=ENWqw2508XPJhsSA)
+![Development diary 3](https://youtu.be/IJAiTlyW8zM?si=c5k2JBdYWdzinGna)
+![Development diary 4](https://youtu.be/V5jz3F1FI8E?si=LoJgnzGEkkOM0ea_)
 
 </details>
 <details>
