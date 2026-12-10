@@ -1,36 +1,37 @@
-# This is a basic workflow to help you get started with Actions
+name: Copy Releases Only
 
-name: CI
-
-# Controls when the workflow will run
 on:
-  # Triggers the workflow on push or pull request events but only for the "Public" branch
-  push:
-    branches: [ "Public" ]
-  pull_request:
-    branches: [ "Public" ]
-
-  # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
-# A workflow run is made up of one or more jobs that can run sequentially or in parallel
+permissions:
+  contents: write
+
 jobs:
-  # This workflow contains a single job called "build"
-  build:
-    # The type of runner that the job will run on
+  copy_releases:
     runs-on: ubuntu-latest
-
-    # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
-      # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
-      - uses: actions/checkout@v4
-
-      # Runs a single command using the runners shell
-      - name: Run a one-line script
-        run: echo Hello, world!
-
-      # Runs a set of commands using the runners shell
-      - name: Run a multi-line script
+      - name: Copy all Releases and Assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          echo Add other actions to build,
-          echo test, and deploy your project.
+          SOURCE="D1m0n93/NS_OGSR_Resourses"
+          TARGET="${{ github.repository }}"
+          
+          TAGS=$(gh release list -R "$SOURCE" --limit 100 --json tagName -q '.[].tagName')
+          echo "Найдены теги: $TAGS"
+          
+          for TAG in $TAGS; do
+            echo "Копируем релиз: $TAG"
+            mkdir -p "rel_$TAG"
+            gh release download "$TAG" -R "$SOURCE" -D "rel_$TAG"
+            
+            TITLE=$(gh release view "$TAG" -R "$SOURCE" --json name -q '.name')
+            gh release view "$TAG" -R "$SOURCE" --json body -q '.body' > "notes_$TAG.txt"
+            
+            gh release create "$TAG" "rel_$TAG"/* \
+              -R "$TARGET" \
+              --title "${TITLE:-$TAG}" \
+              --notes-file "notes_$TAG.txt"
+              
+            rm -rf "rel_$TAG" "notes_$TAG.txt"
+          done
