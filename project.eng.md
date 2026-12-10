@@ -43,6 +43,24 @@ NS OGSR
 </details>
 
 <details>
+<summary>
+Development diaries
+</summary>
+
+**Development diary 1**  
+<iframe src="https://www.youtube.com/embed/dhMjK9UagVY" width="100%" height="315" allowfullscreen></iframe>
+
+**Development diary 2**  
+<iframe src="https://www.youtube.com/embed/-_glvCAbsKY" width="100%" height="315" allowfullscreen></iframe>
+
+**Development diary 3**  
+<iframe src="https://www.youtube.com/embed/IJAiTlyW8zM" width="100%" height="315" allowfullscreen></iframe>
+
+**Development diary 4**  
+<iframe src="https://www.youtube.com/embed/V5jz3F1FI8E" width="100%" height="315" allowfullscreen></iframe>
+
+</details>
+<details>
 <summary>Installation and launch</summary>
 
 1. Open the **NS OGSR** card in OGSR Store and click **Download**.
